@@ -1,0 +1,136 @@
+{
+  "widgetName": { "type": "hidden", "value": "🩸 Blood Alerts — Diablo Edition FINAL" },
+
+  "resolution": {
+    "type": "dropdown", "label": "Résolution du stream",
+    "value": "1920x1080",
+    "options": { "1920x1080": "1920 × 1080 (Full HD)", "2560x1440": "2560 × 1440 (2K / QHD)" },
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "vignetteIntensity": {
+    "type": "slider", "label": "Intensité vignette (0 = invisible, 100 = très sombre)",
+    "value": 60, "min": 0, "max": 100, "step": 5,
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "bgOverlayColor": {
+    "type": "colorpicker", "label": "Couleur fond global (derrière toutes les alertes)",
+    "value": "#000000",
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "bgOverlayOpacity": {
+    "type": "slider", "label": "Opacité fond global (0 = transparent)",
+    "value": 0, "min": 0, "max": 80, "step": 5,
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "usernameSize": {
+    "type": "slider", "label": "Taille du pseudo (px, base 1080p)",
+    "value": 82, "min": 40, "max": 140, "step": 2,
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "textOutlineWidth": {
+    "type": "slider", "label": "Épaisseur contour texte (0 = désactivé)",
+    "value": 0, "min": 0, "max": 6, "step": 1,
+    "group": "🖥️ Résolution & Affichage"
+  },
+  "textOutlineColor": {
+    "type": "colorpicker", "label": "Couleur contour texte",
+    "value": "#000000",
+    "group": "🖥️ Résolution & Affichage"
+  },
+
+  "alertDuration": {
+    "type": "slider", "label": "Durée des alertes (secondes)",
+    "value": 15, "min": 5, "max": 45, "step": 1,
+    "group": "⏱️ Timings"
+  },
+
+  "illoEntryAnim": {
+    "type": "dropdown", "label": "Animation entrée de l'illustration",
+    "value": "slam",
+    "options": {
+      "slam":       "Slam (explose du centre)",
+      "fromLeft":   "Vient de la gauche",
+      "fromSky":    "Tombe du ciel",
+      "fromGround": "Monte du sol"
+    },
+    "group": "🎬 Animations"
+  },
+  "exitAnim": {
+    "type": "dropdown", "label": "Animation de sortie",
+    "value": "blast",
+    "options": {
+      "blast":   "Blast (scale-up + fade)",
+      "flyUp":   "S'envole vers le haut",
+      "shatter": "Se brise en éclats"
+    },
+    "group": "🎬 Animations"
+  },
+  "particleSpeed": {
+    "type": "dropdown", "label": "Vitesse des particules",
+    "value": "normal",
+    "options": { "slow": "Lente", "normal": "Normale", "fast": "Rapide" },
+    "group": "🎬 Animations"
+  },
+  "particleQty": {
+    "type": "dropdown", "label": "Quantité de particules",
+    "value": "normal",
+    "options": { "low": "Peu", "normal": "Normale", "high": "Beaucoup", "extreme": "Extrême" },
+    "group": "🎬 Animations"
+  },
+
+  "bitsThresholdMd": {
+    "type": "number", "label": "Bits — seuil animation améliorée",
+    "value": 100, "min": 10, "max": 9999, "step": 10,
+    "group": "💎 Seuils"
+  },
+  "bitsThresholdLg": {
+    "type": "number", "label": "Bits — seuil animation EXPLOSIVE",
+    "value": 1000, "min": 100, "max": 99999, "step": 50,
+    "group": "💎 Seuils"
+  },
+  "donThresholdMd": {
+    "type": "number", "label": "Don (€) — seuil animation améliorée",
+    "value": 5, "min": 1, "max": 999, "step": 1,
+    "group": "💎 Seuils"
+  },
+  "donThresholdLg": {
+    "type": "number", "label": "Don (€) — seuil animation EXPLOSIVE",
+    "value": 20, "min": 5, "max": 9999, "step": 5,
+    "group": "💎 Seuils"
+  },
+
+  "soundVolume": {
+    "type": "slider", "label": "Volume global (multiplieur — gardez à 100%)",
+    "value": 100, "min": 0, "max": 100, "step": 5,
+    "group": "🔊 Volume & Test"
+  },
+  "volFollow":  { "type": "slider", "label": "Volume Follow",     "value": 60,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundFollow": { "type": "button", "label": "▶ Tester son Follow", "value": "testSoundFollow", "group": "🔊 Volume & Test" },
+  "volSub":     { "type": "slider", "label": "Volume Sub/Resub",  "value": 80,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundSub":    { "type": "button", "label": "▶ Tester son Sub",    "value": "testSoundSub",    "group": "🔊 Volume & Test" },
+  "volGift":    { "type": "slider", "label": "Volume Gift/Bomb",  "value": 75,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundGift":   { "type": "button", "label": "▶ Tester son Gift",   "value": "testSoundGift",   "group": "🔊 Volume & Test" },
+  "volBits":    { "type": "slider", "label": "Volume Bits",        "value": 70,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundBits":   { "type": "button", "label": "▶ Tester son Bits",   "value": "testSoundBits",   "group": "🔊 Volume & Test" },
+  "volDon":     { "type": "slider", "label": "Volume Donation",   "value": 75,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundDon":    { "type": "button", "label": "▶ Tester son Donation","value": "testSoundDon",    "group": "🔊 Volume & Test" },
+  "volRaid":    { "type": "slider", "label": "Volume Raid/Host",  "value": 90,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundRaid":   { "type": "button", "label": "▶ Tester son Raid",   "value": "testSoundRaid",   "group": "🔊 Volume & Test" },
+  "volHype":    { "type": "slider", "label": "Volume Hype Train", "value": 85,  "min": 0, "max": 100, "step": 5, "group": "🔊 Volume & Test" },
+  "testSoundHype":   { "type": "button", "label": "▶ Tester son Hype",   "value": "testSoundHype",   "group": "🔊 Volume & Test" },
+
+  "enableFollow":   { "type": "checkbox", "label": "Alertes Follow",         "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableSub":      { "type": "checkbox", "label": "Alertes Sub / Resub",    "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableGift":     { "type": "checkbox", "label": "Alertes Gift / Bomb",    "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableBits":     { "type": "checkbox", "label": "Alertes Bits",           "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableDonation": { "type": "checkbox", "label": "Alertes Donations",      "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableRaid":     { "type": "checkbox", "label": "Alertes Raids",          "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableHost":     { "type": "checkbox", "label": "Alertes Host",           "value": true,  "group": "🔔 Activer / Désactiver" },
+  "enableHype":     { "type": "checkbox", "label": "Alertes Hype Train",     "value": true,  "group": "🔔 Activer / Désactiver" },
+
+  "queueMax": {
+    "type": "number", "label": "Max alertes en file (999 = illimité)",
+    "value": 999, "min": 1, "max": 999, "step": 1,
+    "group": "⚙️ Avancé"
+  }
+}
